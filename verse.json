@@ -1,11 +1,11 @@
 {
-  "key": "11:114",
-  "reference": "Hud 11:114",
-  "surah_arabic": "هود",
-  "arabic": "وَأَقِمِ ٱلصَّلَوٰةَ طَرَفَىِ ٱلنَّهَارِ وَزُلَفًا مِّنَ ٱلَّيْلِ ۚ إِنَّ ٱلْحَسَنَـٰتِ يُذْهِبْنَ ٱلسَّيِّـَٔاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّٰكِرِينَ",
+  "key": "29:69",
+  "reference": "Al-'Ankabut 29:69",
+  "surah_arabic": "العنكبوت",
+  "arabic": "وَٱلَّذِينَ جَـٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
   "tajweed": [
     [
-      "وَأَقِمِ ",
+      "وَ",
       ""
     ],
     [
@@ -13,63 +13,31 @@
       "ham_wasl"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "صَّلَ",
+      "لَّذِينَ جَ",
       ""
     ],
     [
-      "و",
-      "slnt"
-    ],
-    [
-      "ٰ",
+      "ـٰ",
       "madda_normal"
     ],
     [
-      "ةَ طَرَفَىِ ",
+      "هَدُو",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "ا۟",
+      "slnt"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
+      " فِينَا لَنَهْدِيَ",
+      ""
     ],
     [
       "نّ",
       "ghunnah"
     ],
     [
-      "َهَارِ وَزُلَ",
-      ""
-    ],
-    [
-      "فًا",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "م",
-      "idgham_ghunnah"
-    ],
-    [
-      "ِّنَ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّيْلِ ۚ إِ",
+      "َهُمْ سُبُلَنَا ۚ وَإِ",
       ""
     ],
     [
@@ -85,23 +53,7 @@
       "ham_wasl"
     ],
     [
-      "لْحَسَنَ",
-      ""
-    ],
-    [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "تِ يُذْهِ",
-      ""
-    ],
-    [
-      "بْ",
-      "qalaqah"
-    ],
-    [
-      "نَ ",
+      "للَّهَ لَمَعَ ",
       ""
     ],
     [
@@ -109,27 +61,7 @@
       "ham_wasl"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "سَّيِّـَٔاتِ ۚ ذ",
-      ""
-    ],
-    [
-      "َٰ",
-      "madda_normal"
-    ],
-    [
-      "لِكَ ذِكْرَىٰ لِلذّ",
-      ""
-    ],
-    [
-      "َٰ",
-      "madda_normal"
-    ],
-    [
-      "كِر",
+      "لْمُحْسِن",
       ""
     ],
     [
@@ -141,14 +73,14 @@
       ""
     ],
     [
-      "۝١١٤",
+      "۝٦٩",
       "end"
     ]
   ],
-  "transliteration": "Waaqimi assalata tarafayiannahari wazulafan mina allayli inna alhasanatiyuthhibna assayyi-ati thalika thikraliththakireen",
-  "translation": "And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds. That is a reminder for those who remember.",
+  "transliteration": "Wallatheena jahadoofeena lanahdiyannahum subulana wa-inna AllahalamaAAa almuhsineen",
+  "translation": "And those who strive for Us - We will surely guide them to Our ways. And indeed, Allāh is with the doers of good.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-11-28"
+  "date": "2026-11-29"
 }
