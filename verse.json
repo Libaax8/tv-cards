@@ -1,35 +1,11 @@
 {
-  "key": "29:69",
-  "reference": "Al-'Ankabut 29:69",
-  "surah_arabic": "العنكبوت",
-  "arabic": "وَٱلَّذِينَ جَـٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ",
+  "key": "76:9",
+  "reference": "Al-Insan 76:9",
+  "surah_arabic": "الانسان",
+  "arabic": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ ٱللَّهِ لَا نُرِيدُ مِنكُمْ جَزَآءً وَلَا شُكُورًا",
   "tajweed": [
     [
-      "وَ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّذِينَ جَ",
-      ""
-    ],
-    [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "هَدُو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " فِينَا لَنَهْدِيَ",
+      "إِ",
       ""
     ],
     [
@@ -37,15 +13,23 @@
       "ghunnah"
     ],
     [
-      "َهُمْ سُبُلَنَا ۚ وَإِ",
+      "َمَا نُ",
       ""
     ],
     [
-      "نّ",
-      "ghunnah"
+      "طْ",
+      "qalaqah"
     ],
     [
-      "َ ",
+      "عِمُكُمْ لِوَ",
+      ""
+    ],
+    [
+      "جْ",
+      "qalaqah"
+    ],
+    [
+      "هِ ",
       ""
     ],
     [
@@ -53,34 +37,50 @@
       "ham_wasl"
     ],
     [
-      "للَّهَ لَمَعَ ",
+      "للَّهِ لَا نُرِيدُ مِ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "نك",
+      "ikhafa"
     ],
     [
-      "لْمُحْسِن",
+      "ُمْ جَز",
       ""
     ],
     [
-      "ِي",
-      "madda_permissible"
+      "َا",
+      "madda_obligatory"
     ],
     [
-      "نَ",
+      "ٓ",
       ""
     ],
     [
-      "۝٦٩",
+      "ءً",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "و",
+      "idgham_ghunnah"
+    ],
+    [
+      "َلَا شُكُورًا",
+      ""
+    ],
+    [
+      "۝٩",
       "end"
     ]
   ],
-  "transliteration": "Wallatheena jahadoofeena lanahdiyannahum subulana wa-inna AllahalamaAAa almuhsineen",
-  "translation": "And those who strive for Us - We will surely guide them to Our ways. And indeed, Allāh is with the doers of good.",
+  "transliteration": "Innama nutAAimukum liwajhi Allahila nureedu minkum jazaan wala shukoora",
+  "translation": "[Saying], \"We feed you only for the face [i.e., approval] of Allāh. We wish not from you reward or gratitude.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-11-29"
+  "date": "2026-11-30"
 }
