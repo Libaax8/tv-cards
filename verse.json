@@ -1,11 +1,11 @@
 {
-  "key": "76:9",
-  "reference": "Al-Insan 76:9",
-  "surah_arabic": "الانسان",
-  "arabic": "إِنَّمَا نُطْعِمُكُمْ لِوَجْهِ ٱللَّهِ لَا نُرِيدُ مِنكُمْ جَزَآءً وَلَا شُكُورًا",
+  "key": "6:162",
+  "reference": "Al-An'am 6:162",
+  "surah_arabic": "الأنعام",
+  "arabic": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
   "tajweed": [
     [
-      "إِ",
+      "قُلْ إِ",
       ""
     ],
     [
@@ -13,23 +13,7 @@
       "ghunnah"
     ],
     [
-      "َمَا نُ",
-      ""
-    ],
-    [
-      "طْ",
-      "qalaqah"
-    ],
-    [
-      "عِمُكُمْ لِوَ",
-      ""
-    ],
-    [
-      "جْ",
-      "qalaqah"
-    ],
-    [
-      "هِ ",
+      "َ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ",
       ""
     ],
     [
@@ -37,50 +21,34 @@
       "ham_wasl"
     ],
     [
-      "للَّهِ لَا نُرِيدُ مِ",
+      "لْعَ",
       ""
     ],
     [
-      "نك",
-      "ikhafa"
+      "ـٰ",
+      "madda_normal"
     ],
     [
-      "ُمْ جَز",
+      "لَم",
       ""
     ],
     [
-      "َا",
-      "madda_obligatory"
+      "ِي",
+      "madda_permissible"
     ],
     [
-      "ٓ",
+      "نَ",
       ""
     ],
     [
-      "ءً",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "و",
-      "idgham_ghunnah"
-    ],
-    [
-      "َلَا شُكُورًا",
-      ""
-    ],
-    [
-      "۝٩",
+      "۝١٦٢",
       "end"
     ]
   ],
-  "transliteration": "Innama nutAAimukum liwajhi Allahila nureedu minkum jazaan wala shukoora",
-  "translation": "[Saying], \"We feed you only for the face [i.e., approval] of Allāh. We wish not from you reward or gratitude.",
+  "transliteration": "Qul inna salatee wanusukeewamahyaya wamamatee lillahi rabbialAAalameen",
+  "translation": "Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allāh, Lord of the worlds.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-11-30"
+  "date": "2026-12-01"
 }
