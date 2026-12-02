@@ -1,27 +1,11 @@
 {
-  "key": "6:162",
-  "reference": "Al-An'am 6:162",
-  "surah_arabic": "الأنعام",
-  "arabic": "قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+  "key": "20:114",
+  "reference": "Taha 20:114",
+  "surah_arabic": "طه",
+  "arabic": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
   "tajweed": [
     [
-      "قُلْ إِ",
-      ""
-    ],
-    [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى لِلَّهِ رَبِّ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لْعَ",
+      "فَتَعَ",
       ""
     ],
     [
@@ -29,26 +13,130 @@
       "madda_normal"
     ],
     [
-      "لَم",
+      "لَى ",
       ""
     ],
     [
-      "ِي",
-      "madda_permissible"
+      "ٱ",
+      "ham_wasl"
     ],
     [
-      "نَ",
+      "للَّهُ ",
       ""
     ],
     [
-      "۝١٦٢",
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْمَلِكُ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْحَقُّ ۗ وَلَا تَعْجَلْ بِ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْقُرْءَانِ مِ",
+      ""
+    ],
+    [
+      "ن",
+      "ikhafa"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ق",
+      "ikhafa"
+    ],
+    [
+      "َ",
+      ""
+    ],
+    [
+      "بْ",
+      "qalaqah"
+    ],
+    [
+      "لِ أ",
+      ""
+    ],
+    [
+      "َن",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ي",
+      "idgham_ghunnah"
+    ],
+    [
+      "ُ",
+      ""
+    ],
+    [
+      "قْ",
+      "qalaqah"
+    ],
+    [
+      "ضَ",
+      ""
+    ],
+    [
+      "ىٰٓ",
+      "madda_obligatory"
+    ],
+    [
+      " إِلَيْكَ وَحْيُهُ",
+      ""
+    ],
+    [
+      "ۥ",
+      "madda_normal"
+    ],
+    [
+      " ۖ وَقُ",
+      ""
+    ],
+    [
+      "ل",
+      "idgham_mutaqaribayn"
+    ],
+    [
+      " رَّبِّ زِ",
+      ""
+    ],
+    [
+      "دْ",
+      "qalaqah"
+    ],
+    [
+      "نِى عِلْمًا",
+      ""
+    ],
+    [
+      "۝١١٤",
       "end"
     ]
   ],
-  "transliteration": "Qul inna salatee wanusukeewamahyaya wamamatee lillahi rabbialAAalameen",
-  "translation": "Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allāh, Lord of the worlds.",
+  "transliteration": "FataAAala Allahualmaliku alhaqqu wala taAAjal bilqur-animin qabli an yuqda ilayka wahyuhu waqul rabbizidnee AAilma",
+  "translation": "So high [above all] is Allāh, the Sovereign, the Truth. And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-01"
+  "date": "2026-12-02"
 }
