@@ -1,142 +1,38 @@
 {
-  "key": "20:114",
-  "reference": "Taha 20:114",
-  "surah_arabic": "طه",
-  "arabic": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+  "key": "55:13",
+  "reference": "Ar-Rahman 55:13",
+  "surah_arabic": "الرحمن",
+  "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
   "tajweed": [
     [
-      "فَتَعَ",
+      "فَبِأَىِّ ءَال",
       ""
     ],
     [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "لَى ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "للَّهُ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لْمَلِكُ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لْحَقُّ ۗ وَلَا تَعْجَلْ بِ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لْقُرْءَانِ مِ",
-      ""
-    ],
-    [
-      "ن",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ق",
-      "ikhafa"
-    ],
-    [
-      "َ",
-      ""
-    ],
-    [
-      "بْ",
-      "qalaqah"
-    ],
-    [
-      "لِ أ",
-      ""
-    ],
-    [
-      "َن",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ي",
-      "idgham_ghunnah"
-    ],
-    [
-      "ُ",
-      ""
-    ],
-    [
-      "قْ",
-      "qalaqah"
-    ],
-    [
-      "ضَ",
-      ""
-    ],
-    [
-      "ىٰٓ",
+      "َا",
       "madda_obligatory"
     ],
     [
-      " إِلَيْكَ وَحْيُهُ",
+      "ٓءِ رَبِّكُمَا تُكَذِّب",
       ""
     ],
     [
-      "ۥ",
-      "madda_normal"
+      "َا",
+      "madda_permissible"
     ],
     [
-      " ۖ وَقُ",
+      "نِ",
       ""
     ],
     [
-      "ل",
-      "idgham_mutaqaribayn"
-    ],
-    [
-      " رَّبِّ زِ",
-      ""
-    ],
-    [
-      "دْ",
-      "qalaqah"
-    ],
-    [
-      "نِى عِلْمًا",
-      ""
-    ],
-    [
-      "۝١١٤",
+      "۝١٣",
       "end"
     ]
   ],
-  "transliteration": "FataAAala Allahualmaliku alhaqqu wala taAAjal bilqur-animin qabli an yuqda ilayka wahyuhu waqul rabbizidnee AAilma",
-  "translation": "So high [above all] is Allāh, the Sovereign, the Truth. And, [O Muḥammad], do not hasten with [recitation of] the Qur’ān before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+  "transliteration": "Fabi-ayyi ala-i rabbikumatukaththiban",
+  "translation": "So which of the favors of your Lord would you deny?",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-02"
+  "date": "2026-12-03"
 }
