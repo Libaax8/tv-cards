@@ -1,11 +1,35 @@
 {
-  "key": "55:13",
-  "reference": "Ar-Rahman 55:13",
-  "surah_arabic": "الرحمن",
-  "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "key": "2:269",
+  "reference": "Al-Baqarah 2:269",
+  "surah_arabic": "البقرة",
+  "arabic": "يُؤْتِى ٱلْحِكْمَةَ مَن يَشَآءُ ۚ وَمَن يُؤْتَ ٱلْحِكْمَةَ فَقَدْ أُوتِىَ خَيْرًا كَثِيرًا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَـٰبِ",
   "tajweed": [
     [
-      "فَبِأَىِّ ءَال",
+      "يُؤْتِى ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْحِكْمَةَ م",
+      ""
+    ],
+    [
+      "َن",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ي",
+      "idgham_ghunnah"
+    ],
+    [
+      "َش",
       ""
     ],
     [
@@ -13,26 +37,134 @@
       "madda_obligatory"
     ],
     [
-      "ٓءِ رَبِّكُمَا تُكَذِّب",
+      "ٓءُ ۚ وَم",
       ""
     ],
     [
-      "َا",
+      "َن",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ي",
+      "idgham_ghunnah"
+    ],
+    [
+      "ُؤْتَ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْحِكْمَةَ فَقَ",
+      ""
+    ],
+    [
+      "دْ",
+      "qalaqah"
+    ],
+    [
+      " أُوتِىَ خَيْ",
+      ""
+    ],
+    [
+      "رًا",
+      "ikhafa"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ك",
+      "ikhafa"
+    ],
+    [
+      "َثِي",
+      ""
+    ],
+    [
+      "رًا",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ۗ",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "و",
+      "idgham_ghunnah"
+    ],
+    [
+      "َمَا يَذَّكَّرُ إِلّ",
+      ""
+    ],
+    [
+      "َآ",
+      "madda_obligatory"
+    ],
+    [
+      " أُ",
+      ""
+    ],
+    [
+      "و۟",
+      "slnt"
+    ],
+    [
+      "لُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْأَلْبَ",
+      ""
+    ],
+    [
+      "ـٰ",
       "madda_permissible"
     ],
     [
-      "نِ",
+      "ب",
+      "qalaqah"
+    ],
+    [
+      "ِ",
       ""
     ],
     [
-      "۝١٣",
+      "۝٢٦٩",
       "end"
     ]
   ],
-  "transliteration": "Fabi-ayyi ala-i rabbikumatukaththiban",
-  "translation": "So which of the favors of your Lord would you deny?",
+  "transliteration": "Yu/tee alhikmata man yashaowaman yu/ta alhikmata faqad ootiya khayran katheeran wamayaththakkaru illa oloo al-albab",
+  "translation": "He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-03"
+  "date": "2026-12-04"
 }
