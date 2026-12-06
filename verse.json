@@ -1,19 +1,19 @@
 {
-  "key": "15:9",
-  "reference": "Al-Hijr 15:9",
-  "surah_arabic": "الحجر",
-  "arabic": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَـٰفِظُونَ",
+  "key": "33:70",
+  "reference": "Al-Ahzab 33:70",
+  "surah_arabic": "الأحزاب",
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًا سَدِيدًا",
   "tajweed": [
     [
-      "إِ",
+      "يَ",
       ""
     ],
     [
-      "نّ",
-      "ghunnah"
+      "ـٰٓ",
+      "madda_obligatory"
     ],
     [
-      "َا نَحْنُ نَزَّلْنَا ",
+      "أَيُّهَا ",
       ""
     ],
     [
@@ -21,54 +21,74 @@
       "ham_wasl"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "ذِّكْرَ وَإِ",
+      "لَّذِينَ ءَامَنُو",
       ""
     ],
     [
-      "نّ",
-      "ghunnah"
+      "ا۟",
+      "slnt"
     ],
     [
-      "َا لَهُ",
+      " ",
       ""
     ],
     [
-      "ۥ",
-      "madda_normal"
+      "ٱ",
+      "ham_wasl"
     ],
     [
-      " لَحَ",
+      "تَّقُو",
       ""
     ],
     [
-      "ـٰ",
-      "madda_normal"
+      "ا۟",
+      "slnt"
     ],
     [
-      "فِظ",
+      " ",
       ""
     ],
     [
-      "ُو",
-      "madda_permissible"
+      "ٱ",
+      "ham_wasl"
     ],
     [
-      "نَ",
+      "للَّهَ وَقُولُو",
       ""
     ],
     [
-      "۝٩",
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " قَوْل",
+      ""
+    ],
+    [
+      "ً",
+      "ikhafa"
+    ],
+    [
+      "ا ",
+      ""
+    ],
+    [
+      "س",
+      "ikhafa"
+    ],
+    [
+      "َدِيدًا",
+      ""
+    ],
+    [
+      "۝٧٠",
       "end"
     ]
   ],
-  "transliteration": "Inna nahnu nazzalna aththikrawa-inna lahu lahafithoon",
-  "translation": "Indeed, it is We who sent down the message [i.e., the Qur’ān], and indeed, We will be its guardian.",
+  "transliteration": "Ya ayyuha allatheena amanooittaqoo Allaha waqooloo qawlan sadeeda",
+  "translation": "O you who have believed, fear Allāh and speak words of appropriate justice.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-05"
+  "date": "2026-12-06"
 }
