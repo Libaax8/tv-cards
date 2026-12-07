@@ -1,94 +1,54 @@
 {
-  "key": "33:70",
-  "reference": "Al-Ahzab 33:70",
-  "surah_arabic": "الأحزاب",
-  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًا سَدِيدًا",
+  "key": "99:7",
+  "reference": "Az-Zalzalah 99:7",
+  "surah_arabic": "الزلزلة",
+  "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
   "tajweed": [
     [
-      "يَ",
+      "فَم",
       ""
     ],
     [
-      "ـٰٓ",
-      "madda_obligatory"
-    ],
-    [
-      "أَيُّهَا ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّذِينَ ءَامَنُو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
+      "َن",
+      "idgham_ghunnah"
     ],
     [
       " ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "ي",
+      "idgham_ghunnah"
     ],
     [
-      "تَّقُو",
+      "َعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْ",
       ""
     ],
     [
-      "ا۟",
-      "slnt"
+      "رًا",
+      "idgham_ghunnah"
     ],
     [
       " ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "ي",
+      "idgham_ghunnah"
     ],
     [
-      "للَّهَ وَقُولُو",
+      "َرَهُۥ",
       ""
     ],
     [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " قَوْل",
-      ""
-    ],
-    [
-      "ً",
-      "ikhafa"
-    ],
-    [
-      "ا ",
-      ""
-    ],
-    [
-      "س",
-      "ikhafa"
-    ],
-    [
-      "َدِيدًا",
-      ""
-    ],
-    [
-      "۝٧٠",
+      "۝٧",
       "end"
     ]
   ],
-  "transliteration": "Ya ayyuha allatheena amanooittaqoo Allaha waqooloo qawlan sadeeda",
-  "translation": "O you who have believed, fear Allāh and speak words of appropriate justice.",
+  "transliteration": "Faman yaAAmal mithqala tharratinkhayran yarah",
+  "translation": "So whoever does an atom's weight of good will see it,",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-06"
+  "date": "2026-12-07"
 }
