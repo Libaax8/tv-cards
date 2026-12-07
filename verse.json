@@ -1,15 +1,67 @@
 {
-  "key": "99:7",
-  "reference": "Az-Zalzalah 99:7",
-  "surah_arabic": "الزلزلة",
-  "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ",
+  "key": "8:2",
+  "reference": "Al-Anfal 8:2",
+  "surah_arabic": "الأنفال",
+  "arabic": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَـٰتُهُۥ زَادَتْهُمْ إِيمَـٰنًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
   "tajweed": [
     [
-      "فَم",
+      "إِ",
       ""
     ],
     [
-      "َن",
+      "نّ",
+      "ghunnah"
+    ],
+    [
+      "َمَا ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْمُؤْمِنُونَ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لَّذِينَ إِذَا ذُكِرَ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "للَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَ",
+      ""
+    ],
+    [
+      "ـٰ",
+      "madda_normal"
+    ],
+    [
+      "تُهُ",
+      ""
+    ],
+    [
+      "ۥ",
+      "madda_normal"
+    ],
+    [
+      " زَادَتْهُمْ إِيمَ",
+      ""
+    ],
+    [
+      "ـٰ",
+      "madda_normal"
+    ],
+    [
+      "نًا",
       "idgham_ghunnah"
     ],
     [
@@ -17,38 +69,30 @@
       ""
     ],
     [
-      "ي",
+      "و",
       "idgham_ghunnah"
     ],
     [
-      "َعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْ",
+      "َعَلَىٰ رَبِّهِمْ يَتَوَكَّل",
       ""
     ],
     [
-      "رًا",
-      "idgham_ghunnah"
+      "ُو",
+      "madda_permissible"
     ],
     [
-      " ",
+      "نَ",
       ""
     ],
     [
-      "ي",
-      "idgham_ghunnah"
-    ],
-    [
-      "َرَهُۥ",
-      ""
-    ],
-    [
-      "۝٧",
+      "۝٢",
       "end"
     ]
   ],
-  "transliteration": "Faman yaAAmal mithqala tharratinkhayran yarah",
-  "translation": "So whoever does an atom's weight of good will see it,",
+  "transliteration": "Innama almu/minoona allatheenaitha thukira Allahu wajilat quloobuhum wa-ithatuliyat AAalayhim ayatuhu zadat-hum eemananwaAAala rabbihim yatawakkaloon",
+  "translation": "The believers are only those who, when Allāh is mentioned, their hearts become fearful, and when His verses are recited to them, it increases them in faith; and upon their Lord they rely -",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-07"
+  "date": "2026-12-08"
 }
