@@ -1,35 +1,27 @@
 {
-  "key": "8:2",
-  "reference": "Al-Anfal 8:2",
-  "surah_arabic": "الأنفال",
-  "arabic": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَـٰتُهُۥ زَادَتْهُمْ إِيمَـٰنًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+  "key": "23:97",
+  "reference": "Al-Mu'minun 23:97",
+  "surah_arabic": "المؤمنون",
+  "arabic": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَـٰطِينِ",
   "tajweed": [
     [
-      "إِ",
+      "وَقُ",
       ""
     ],
     [
-      "نّ",
-      "ghunnah"
+      "ل",
+      "idgham_mutaqaribayn"
     ],
     [
-      "َمَا ",
+      " رَّبِّ أَعُوذُ بِكَ مِنْ هَمَز",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "َٰ",
+      "madda_normal"
     ],
     [
-      "لْمُؤْمِنُونَ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّذِينَ إِذَا ذُكِرَ ",
+      "تِ ",
       ""
     ],
     [
@@ -37,7 +29,11 @@
       "ham_wasl"
     ],
     [
-      "للَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَ",
+      "ل",
+      "laam_shamsiyah"
+    ],
+    [
+      "شَّيَ",
       ""
     ],
     [
@@ -45,54 +41,26 @@
       "madda_normal"
     ],
     [
-      "تُهُ",
+      "ط",
       ""
     ],
     [
-      "ۥ",
-      "madda_normal"
-    ],
-    [
-      " زَادَتْهُمْ إِيمَ",
-      ""
-    ],
-    [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "نًا",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "و",
-      "idgham_ghunnah"
-    ],
-    [
-      "َعَلَىٰ رَبِّهِمْ يَتَوَكَّل",
-      ""
-    ],
-    [
-      "ُو",
+      "ِي",
       "madda_permissible"
     ],
     [
-      "نَ",
+      "نِ",
       ""
     ],
     [
-      "۝٢",
+      "۝٩٧",
       "end"
     ]
   ],
-  "transliteration": "Innama almu/minoona allatheenaitha thukira Allahu wajilat quloobuhum wa-ithatuliyat AAalayhim ayatuhu zadat-hum eemananwaAAala rabbihim yatawakkaloon",
-  "translation": "The believers are only those who, when Allāh is mentioned, their hearts become fearful, and when His verses are recited to them, it increases them in faith; and upon their Lord they rely -",
+  "transliteration": "Waqul rabbi aAAoothu bika min hamazatiashshayateen",
+  "translation": "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-08"
+  "date": "2026-12-09"
 }

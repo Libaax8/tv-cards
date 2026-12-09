@@ -1,14 +1,14 @@
 {
   "cards": [
     {
-      "subtitle": "Next prayer, tomorrow",
-      "title": "Fajr 07:20",
-      "value": "Iqamah 07:30"
+      "subtitle": "Next prayer",
+      "title": "Dhuhr 12:14",
+      "value": "Iqamah 12:30"
     },
     {
       "subtitle": "Morning, Tawfiiq",
-      "title": "Fajr 07:19",
-      "value": "Sunrise 09:03"
+      "title": "Fajr 07:20",
+      "value": "Sunrise 09:05"
     },
     {
       "subtitle": "Midday",
@@ -17,28 +17,28 @@
     },
     {
       "subtitle": "Evening",
-      "title": "Maghrib 15:17",
-      "value": "Isha 16:53"
+      "title": "Maghrib 15:16",
+      "value": "Isha 16:52"
     },
     {
       "subtitle": "Jumu'ah",
       "title": "Friday 12:30",
-      "value": "In 3 days"
+      "value": "In 2 days"
     },
     {
       "subtitle": "Hijri date",
-      "title": "28 Jumada II 1448",
-      "value": "Ramadan in ~62 days"
+      "title": "29 Jumada II 1448",
+      "value": "Ramadan in ~61 days"
     },
     {
-      "subtitle": "Sunnah fast",
+      "subtitle": "Sunnah fast tomorrow",
       "title": "Thursday",
       "value": "Suhoor before 07:22"
     },
     {
       "subtitle": "Dhikr of the day",
-      "title": "Allahu Akbar",
-      "value": "34 times after prayer"
+      "title": "Astaghfirullah",
+      "value": "100 times a day"
     }
   ]
 }
