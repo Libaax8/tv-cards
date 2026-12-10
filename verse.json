@@ -1,27 +1,11 @@
 {
-  "key": "23:97",
-  "reference": "Al-Mu'minun 23:97",
-  "surah_arabic": "المؤمنون",
-  "arabic": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَـٰطِينِ",
+  "key": "64:16",
+  "reference": "At-Taghabun 64:16",
+  "surah_arabic": "التغابن",
+  "arabic": "فَٱتَّقُوا۟ ٱللَّهَ مَا ٱسْتَطَعْتُمْ وَٱسْمَعُوا۟ وَأَطِيعُوا۟ وَأَنفِقُوا۟ خَيْرًا لِّأَنفُسِكُمْ ۗ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
   "tajweed": [
     [
-      "وَقُ",
-      ""
-    ],
-    [
-      "ل",
-      "idgham_mutaqaribayn"
-    ],
-    [
-      " رَّبِّ أَعُوذُ بِكَ مِنْ هَمَز",
-      ""
-    ],
-    [
-      "َٰ",
-      "madda_normal"
-    ],
-    [
-      "تِ ",
+      "فَ",
       ""
     ],
     [
@@ -29,38 +13,162 @@
       "ham_wasl"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "شَّيَ",
+      "تَّقُو",
       ""
     ],
     [
-      "ـٰ",
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "للَّهَ مَا ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "سْتَطَعْتُمْ وَ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "سْمَعُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " وَأَطِيعُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " وَأَ",
+      ""
+    ],
+    [
+      "نف",
+      "ikhafa"
+    ],
+    [
+      "ِقُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " خَيْ",
+      ""
+    ],
+    [
+      "رًا",
+      "idgham_wo_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ل",
+      "idgham_wo_ghunnah"
+    ],
+    [
+      "ِّأَ",
+      ""
+    ],
+    [
+      "نف",
+      "ikhafa"
+    ],
+    [
+      "ُسِكُمْ ۗ وَم",
+      ""
+    ],
+    [
+      "َن",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ي",
+      "idgham_ghunnah"
+    ],
+    [
+      "ُوقَ شُحَّ نَفْسِه",
+      ""
+    ],
+    [
+      "ِۦ",
       "madda_normal"
     ],
     [
-      "ط",
+      " فَأُ",
       ""
     ],
     [
-      "ِي",
+      "و۟",
+      "slnt"
+    ],
+    [
+      "لَ",
+      ""
+    ],
+    [
+      "ـٰٓ",
+      "madda_obligatory"
+    ],
+    [
+      "ئِكَ هُمُ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْمُفْلِح",
+      ""
+    ],
+    [
+      "ُو",
       "madda_permissible"
     ],
     [
-      "نِ",
+      "نَ",
       ""
     ],
     [
-      "۝٩٧",
+      "۝١٦",
       "end"
     ]
   ],
-  "transliteration": "Waqul rabbi aAAoothu bika min hamazatiashshayateen",
-  "translation": "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
+  "transliteration": "Fattaqoo Allaha maistataAAtum wasmaAAoo waateeAAoo waanfiqookhayran li-anfusikum waman yooqa shuhha nafsihi faola-ikahumu almuflihoon",
+  "translation": "So fear Allāh as much as you are able and listen and obey and spend [in the way of Allāh]; it is better for your selves. And whoever is protected from the stinginess of his soul - it is those who will be the successful.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-09"
+  "date": "2026-12-10"
 }
