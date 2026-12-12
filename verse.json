@@ -1,55 +1,11 @@
 {
-  "key": "3:133",
-  "reference": "Ali 'Imran 3:133",
-  "surah_arabic": "آل عمران",
-  "arabic": "وَسَارِعُوٓا۟ إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ عَرْضُهَا ٱلسَّمَـٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ",
+  "key": "16:128",
+  "reference": "An-Nahl 16:128",
+  "surah_arabic": "النحل",
+  "arabic": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَوا۟ وَّٱلَّذِينَ هُم مُّحْسِنُونَ",
   "tajweed": [
     [
-      "وَسَارِع",
-      ""
-    ],
-    [
-      "ُوٓ",
-      "madda_obligatory"
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " إِلَىٰ مَغْفِرَ",
-      ""
-    ],
-    [
-      "ةٍ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "م",
-      "idgham_ghunnah"
-    ],
-    [
-      "ّ",
-      ""
-    ],
-    [
-      "ِن",
-      "idgham_wo_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ر",
-      "idgham_wo_ghunnah"
-    ],
-    [
-      "َّبِّكُمْ وَجَ",
+      "إِ",
       ""
     ],
     [
@@ -57,7 +13,7 @@
       "ghunnah"
     ],
     [
-      "َةٍ عَرْضُهَا ",
+      "َ ",
       ""
     ],
     [
@@ -65,27 +21,7 @@
       "ham_wasl"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "سَّمَ",
-      ""
-    ],
-    [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "و",
-      ""
-    ],
-    [
-      "َٰ",
-      "madda_normal"
-    ],
-    [
-      "تُ وَ",
+      "للَّهَ مَعَ ",
       ""
     ],
     [
@@ -93,11 +29,51 @@
       "ham_wasl"
     ],
     [
-      "لْأَرْضُ أُعِدَّتْ لِلْمُتَّق",
+      "لَّذِينَ ",
       ""
     ],
     [
-      "ِي",
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "تَّقَو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " وَّ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لَّذِينَ ه",
+      ""
+    ],
+    [
+      "ُم",
+      "idgham_shafawi"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "م",
+      "idgham_shafawi"
+    ],
+    [
+      "ُّحْسِن",
+      ""
+    ],
+    [
+      "ُو",
       "madda_permissible"
     ],
     [
@@ -105,14 +81,14 @@
       ""
     ],
     [
-      "۝١٣٣",
+      "۝١٢٨",
       "end"
     ]
   ],
-  "transliteration": "WasariAAoo ila maghfiratinmin rabbikum wajannatin AAarduha assamawatuwal-ardu oAAiddat lilmuttaqeen",
-  "translation": "And hasten to forgiveness from your Lord and a garden [i.e., Paradise] as wide as the heavens and earth, prepared for the righteous",
+  "transliteration": "Inna Allaha maAAa allatheenaittaqaw wallatheena hum muhsinoon",
+  "translation": "Indeed, Allāh is with those who fear Him and those who are doers of good.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-11"
+  "date": "2026-12-12"
 }
