@@ -1,94 +1,94 @@
 {
-  "key": "16:128",
-  "reference": "An-Nahl 16:128",
-  "surah_arabic": "النحل",
-  "arabic": "إِنَّ ٱللَّهَ مَعَ ٱلَّذِينَ ٱتَّقَوا۟ وَّٱلَّذِينَ هُم مُّحْسِنُونَ",
+  "key": "42:19",
+  "reference": "Ash-Shuraa 42:19",
+  "surah_arabic": "الشورى",
+  "arabic": "ٱللَّهُ لَطِيفٌۢ بِعِبَادِهِۦ يَرْزُقُ مَن يَشَآءُ ۖ وَهُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ",
   "tajweed": [
     [
-      "إِ",
+      "ٱللَّهُ لَطِي",
       ""
     ],
     [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "للَّهَ مَعَ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّذِينَ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "تَّقَو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " وَّ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّذِينَ ه",
-      ""
-    ],
-    [
-      "ُم",
-      "idgham_shafawi"
+      "فٌۢ",
+      "iqlab"
     ],
     [
       " ",
       ""
     ],
     [
-      "م",
-      "idgham_shafawi"
+      "ب",
+      "iqlab"
     ],
     [
-      "ُّحْسِن",
+      "ِعِبَادِه",
       ""
     ],
     [
-      "ُو",
+      "ِۦ",
+      "madda_normal"
+    ],
+    [
+      " يَرْزُقُ م",
+      ""
+    ],
+    [
+      "َن",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ي",
+      "idgham_ghunnah"
+    ],
+    [
+      "َش",
+      ""
+    ],
+    [
+      "َا",
+      "madda_obligatory"
+    ],
+    [
+      "ٓءُ ۖ وَهُوَ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْقَوِىُّ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْعَز",
+      ""
+    ],
+    [
+      "ِي",
       "madda_permissible"
     ],
     [
-      "نَ",
+      "زُ",
       ""
     ],
     [
-      "۝١٢٨",
+      "۝١٩",
       "end"
     ]
   ],
-  "transliteration": "Inna Allaha maAAa allatheenaittaqaw wallatheena hum muhsinoon",
-  "translation": "Indeed, Allāh is with those who fear Him and those who are doers of good.",
+  "transliteration": "Allahu lateefun biAAibadihiyarzuqu man yashao wahuwa alqawiyyu alAAazeez",
+  "translation": "Allāh is Subtle with His servants; He gives provision to whom He wills. And He is the Powerful, the Exalted in Might.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-12"
+  "date": "2026-12-13"
 }
