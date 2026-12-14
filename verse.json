@@ -1,27 +1,131 @@
 {
-  "key": "42:19",
-  "reference": "Ash-Shuraa 42:19",
-  "surah_arabic": "الشورى",
-  "arabic": "ٱللَّهُ لَطِيفٌۢ بِعِبَادِهِۦ يَرْزُقُ مَن يَشَآءُ ۖ وَهُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ",
+  "key": "2:286",
+  "reference": "Al-Baqarah 2:286",
+  "surah_arabic": "البقرة",
+  "arabic": "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
   "tajweed": [
     [
-      "ٱللَّهُ لَطِي",
+      "لَا يُكَلِّفُ ",
       ""
     ],
     [
-      "فٌۢ",
-      "iqlab"
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "للَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "كْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْن",
+      ""
+    ],
+    [
+      "َآ",
+      "madda_obligatory"
+    ],
+    [
+      " إ",
+      ""
+    ],
+    [
+      "ِن",
+      "idgham_ghunnah"
     ],
     [
       " ",
       ""
     ],
     [
-      "ب",
-      "iqlab"
+      "ن",
+      "idgham_ghunnah"
     ],
     [
-      "ِعِبَادِه",
+      "َّسِين",
+      ""
+    ],
+    [
+      "َآ",
+      "madda_obligatory"
+    ],
+    [
+      " أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْن",
+      ""
+    ],
+    [
+      "َآ",
+      "madda_obligatory"
+    ],
+    [
+      " إِصْ",
+      ""
+    ],
+    [
+      "رًا",
+      "ikhafa"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ك",
+      "ikhafa"
+    ],
+    [
+      "َمَا حَمَلْتَهُ",
+      ""
+    ],
+    [
+      "ۥ",
+      "madda_normal"
+    ],
+    [
+      " عَلَى ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لَّذِينَ مِ",
+      ""
+    ],
+    [
+      "ن",
+      "ikhafa"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "ق",
+      "ikhafa"
+    ],
+    [
+      "َ",
+      ""
+    ],
+    [
+      "بْ",
+      "qalaqah"
+    ],
+    [
+      "لِنَا ۚ رَبَّنَا وَلَا تُحَ",
+      ""
+    ],
+    [
+      "مّ",
+      "ghunnah"
+    ],
+    [
+      "ِلْنَا مَا لَا طَاقَةَ لَنَا بِه",
       ""
     ],
     [
@@ -29,31 +133,71 @@
       "madda_normal"
     ],
     [
-      " يَرْزُقُ م",
+      " ۖ وَ",
       ""
     ],
     [
-      "َن",
-      "idgham_ghunnah"
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "عْفُ عَ",
+      ""
+    ],
+    [
+      "نّ",
+      "ghunnah"
+    ],
+    [
+      "َا وَ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "غْفِرْ لَنَا وَ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "رْحَمْن",
+      ""
+    ],
+    [
+      "َآ",
+      "madda_obligatory"
     ],
     [
       " ",
       ""
     ],
     [
-      "ي",
-      "idgham_ghunnah"
-    ],
-    [
-      "َش",
-      ""
-    ],
-    [
-      "َا",
+      "ۚ",
       "madda_obligatory"
     ],
     [
-      "ٓءُ ۖ وَهُوَ ",
+      " أَ",
+      ""
+    ],
+    [
+      "نت",
+      "ikhafa"
+    ],
+    [
+      "َ مَوْلَ",
+      ""
+    ],
+    [
+      "ىٰ",
+      "madda_normal"
+    ],
+    [
+      "نَا فَ",
       ""
     ],
     [
@@ -61,7 +205,11 @@
       "ham_wasl"
     ],
     [
-      "لْقَوِىُّ ",
+      "نص",
+      "ikhafa"
+    ],
+    [
+      "ُرْنَا عَلَى ",
       ""
     ],
     [
@@ -69,7 +217,23 @@
       "ham_wasl"
     ],
     [
-      "لْعَز",
+      "لْقَوْمِ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْكَ",
+      ""
+    ],
+    [
+      "ـٰ",
+      "madda_normal"
+    ],
+    [
+      "فِر",
       ""
     ],
     [
@@ -77,18 +241,18 @@
       "madda_permissible"
     ],
     [
-      "زُ",
+      "نَ",
       ""
     ],
     [
-      "۝١٩",
+      "۝٢٨٦",
       "end"
     ]
   ],
-  "transliteration": "Allahu lateefun biAAibadihiyarzuqu man yashao wahuwa alqawiyyu alAAazeez",
-  "translation": "Allāh is Subtle with His servants; He gives provision to whom He wills. And He is the Powerful, the Exalted in Might.",
+  "transliteration": "La yukallifu Allahu nafsanilla wusAAaha laha ma kasabatwaAAalayha ma iktasabat rabbana latu-akhithna in naseena aw akhta/narabbana wala tahmil AAalayna isrankama hamaltahu AAala allatheena minqablina rabbana wala tuhammilnama la taqata lana bihi waAAfuAAanna waghfir lana warhamnaanta mawlana fansurna AAalaalqawmi alkafireen",
+  "translation": "Allāh does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-13"
+  "date": "2026-12-14"
 }
