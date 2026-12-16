@@ -1,15 +1,15 @@
 {
-  "key": "11:6",
-  "reference": "Hud 11:6",
-  "surah_arabic": "هود",
-  "arabic": "وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِى كِتَـٰبٍ مُّبِينٍ",
+  "key": "29:57",
+  "reference": "Al-'Ankabut 29:57",
+  "surah_arabic": "العنكبوت",
+  "arabic": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۖ ثُمَّ إِلَيْنَا تُرْجَعُونَ",
   "tajweed": [
     [
-      "وَمَا مِ",
+      "كُلُّ نَفْ",
       ""
     ],
     [
-      "ن",
+      "سٍ",
       "ikhafa"
     ],
     [
@@ -17,31 +17,15 @@
       ""
     ],
     [
-      "د",
+      "ذ",
       "ikhafa"
     ],
     [
       "َا",
-      "madda_necessary"
+      "madda_obligatory"
     ],
     [
-      "ٓبَّ",
-      ""
-    ],
-    [
-      "ةٍ",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ف",
-      "ikhafa"
-    ],
-    [
-      "ِى ",
+      "ٓئِقَةُ ",
       ""
     ],
     [
@@ -49,70 +33,34 @@
       "ham_wasl"
     ],
     [
-      "لْأَرْضِ إِلَّا عَلَى ",
+      "لْمَوْتِ ۖ ثُ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "مّ",
+      "ghunnah"
     ],
     [
-      "للَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُ",
+      "َ إِلَيْنَا تُرْجَع",
       ""
     ],
     [
-      "لٌّ",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ف",
-      "ikhafa"
-    ],
-    [
-      "ِى كِتَ",
-      ""
-    ],
-    [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "بٍ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "م",
-      "idgham_ghunnah"
-    ],
-    [
-      "ُّب",
-      ""
-    ],
-    [
-      "ِي",
+      "ُو",
       "madda_permissible"
     ],
     [
-      "نٍ",
+      "نَ",
       ""
     ],
     [
-      "۝٦",
+      "۝٥٧",
       "end"
     ]
   ],
-  "transliteration": "Wama min dabbatin fee al-ardiilla AAala Allahi rizquha wayaAAlamumustaqarraha wamustawdaAAaha kullun fee kitabinmubeen",
-  "translation": "And there is no creature on earth but that upon Allāh is its provision, and He knows its place of dwelling and place of storage. All is in a clear register.",
+  "transliteration": "Kullu nafsin tha-iqatu almawti thummailayna turjaAAoon",
+  "translation": "Every soul will taste death. Then to Us will you be returned.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-15"
+  "date": "2026-12-16"
 }
