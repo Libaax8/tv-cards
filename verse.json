@@ -1,31 +1,11 @@
 {
-  "key": "29:57",
-  "reference": "Al-'Ankabut 29:57",
-  "surah_arabic": "العنكبوت",
-  "arabic": "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۖ ثُمَّ إِلَيْنَا تُرْجَعُونَ",
+  "key": "73:8",
+  "reference": "Al-Muzzammil 73:8",
+  "surah_arabic": "المزمل",
+  "arabic": "وَٱذْكُرِ ٱسْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
   "tajweed": [
     [
-      "كُلُّ نَفْ",
-      ""
-    ],
-    [
-      "سٍ",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ذ",
-      "ikhafa"
-    ],
-    [
-      "َا",
-      "madda_obligatory"
-    ],
-    [
-      "ٓئِقَةُ ",
+      "وَ",
       ""
     ],
     [
@@ -33,34 +13,34 @@
       "ham_wasl"
     ],
     [
-      "لْمَوْتِ ۖ ثُ",
+      "ذْكُرِ ",
       ""
     ],
     [
-      "مّ",
-      "ghunnah"
+      "ٱ",
+      "ham_wasl"
     ],
     [
-      "َ إِلَيْنَا تُرْجَع",
+      "سْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَ",
       ""
     ],
     [
-      "ُو",
-      "madda_permissible"
+      "بْ",
+      "qalaqah"
     ],
     [
-      "نَ",
+      "تِيلًا",
       ""
     ],
     [
-      "۝٥٧",
+      "۝٨",
       "end"
     ]
   ],
-  "transliteration": "Kullu nafsin tha-iqatu almawti thummailayna turjaAAoon",
-  "translation": "Every soul will taste death. Then to Us will you be returned.",
+  "transliteration": "Wathkuri isma rabbikawatabattal ilayhi tabteela",
+  "translation": "And remember the name of your Lord and devote yourself to Him with [complete] devotion.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }
