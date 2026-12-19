@@ -1,38 +1,54 @@
 {
-  "key": "20:25",
-  "reference": "Taha 20:25",
-  "surah_arabic": "طه",
-  "arabic": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+  "key": "53:39",
+  "reference": "An-Najm 53:39",
+  "surah_arabic": "النجم",
+  "arabic": "وَأَن لَّيْسَ لِلْإِنسَـٰنِ إِلَّا مَا سَعَىٰ",
   "tajweed": [
     [
-      "قَالَ رَبِّ ",
+      "وَأ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
+      "َن",
+      "idgham_wo_ghunnah"
     ],
     [
-      "شْرَحْ لِى صَ",
+      " ",
       ""
     ],
     [
-      "دْ",
-      "qalaqah"
+      "ل",
+      "idgham_wo_ghunnah"
     ],
     [
-      "رِى",
+      "َّيْسَ لِلْإِ",
       ""
     ],
     [
-      "۝٢٥",
+      "نس",
+      "ikhafa"
+    ],
+    [
+      "َ",
+      ""
+    ],
+    [
+      "ـٰ",
+      "madda_normal"
+    ],
+    [
+      "نِ إِلَّا مَا سَعَىٰ",
+      ""
+    ],
+    [
+      "۝٣٩",
       "end"
     ]
   ],
-  "transliteration": "Qala rabbi ishrah lee sadree",
-  "translation": "[Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]",
+  "transliteration": "Waan laysa lil-insani illa masaAAa",
+  "translation": "And that there is not for man except that [good] for which he strives",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-19"
+  "date": "2026-12-20"
 }
