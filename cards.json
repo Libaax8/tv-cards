@@ -1,18 +1,18 @@
 {
   "cards": [
     {
-      "subtitle": "Next prayer, tomorrow",
+      "subtitle": "Next prayer",
       "title": "Fajr 07:31",
       "value": "Iqamah 07:41"
     },
     {
       "subtitle": "Morning, Tawfiiq",
-      "title": "Fajr 07:30",
-      "value": "Sunrise 09:16"
+      "title": "Fajr 07:31",
+      "value": "Sunrise 09:17"
     },
     {
       "subtitle": "Midday",
-      "title": "Dhuhr 12:18",
+      "title": "Dhuhr 12:19",
       "value": "Asr 13:06"
     },
     {
@@ -22,13 +22,13 @@
     },
     {
       "subtitle": "Jumu'ah",
-      "title": "Today 12:30",
-      "value": "Prayer 12:50"
+      "title": "Friday 12:30",
+      "value": "In 6 days"
     },
     {
       "subtitle": "Hijri date",
-      "title": "9 Rajab 1448",
-      "value": "Ramadan in ~52 days"
+      "title": "10 Rajab 1448",
+      "value": "Ramadan in ~51 days"
     },
     {
       "subtitle": "Sunnah fast",
@@ -37,8 +37,8 @@
     },
     {
       "subtitle": "Dhikr of the day",
-      "title": "Salawat on the Prophet",
-      "value": "Most of all on Friday"
+      "title": "Hasbunallah",
+      "value": "Allah is enough for us"
     }
   ]
 }

@@ -1,19 +1,11 @@
 {
-  "key": "6:54",
-  "reference": "Al-An'am 6:54",
-  "surah_arabic": "الأنعام",
-  "arabic": "وَإِذَا جَآءَكَ ٱلَّذِينَ يُؤْمِنُونَ بِـَٔايَـٰتِنَا فَقُلْ سَلَـٰمٌ عَلَيْكُمْ ۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ٱلرَّحْمَةَ ۖ أَنَّهُۥ مَنْ عَمِلَ مِنكُمْ سُوٓءًۢا بِجَهَـٰلَةٍ ثُمَّ تَابَ مِنۢ بَعْدِهِۦ وَأَصْلَحَ فَأَنَّهُۥ غَفُورٌ رَّحِيمٌ",
+  "key": "20:25",
+  "reference": "Taha 20:25",
+  "surah_arabic": "طه",
+  "arabic": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
   "tajweed": [
     [
-      "وَإِذَا ج",
-      ""
-    ],
-    [
-      "َا",
-      "madda_obligatory"
-    ],
-    [
-      "ٓءَكَ ",
+      "قَالَ رَبِّ ",
       ""
     ],
     [
@@ -21,190 +13,26 @@
       "ham_wasl"
     ],
     [
-      "لَّذِينَ يُؤْمِنُونَ بِـَٔايَ",
+      "شْرَحْ لِى صَ",
       ""
     ],
     [
-      "ـٰ",
-      "madda_normal"
+      "دْ",
+      "qalaqah"
     ],
     [
-      "تِنَا فَقُلْ سَلَ",
+      "رِى",
       ""
     ],
     [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "مٌ عَلَيْكُمْ ۖ كَتَبَ رَبُّكُمْ عَلَىٰ نَفْسِهِ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "رَّحْمَةَ ۖ أَ",
-      ""
-    ],
-    [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َهُ",
-      ""
-    ],
-    [
-      "ۥ",
-      "madda_normal"
-    ],
-    [
-      " مَنْ عَمِلَ مِ",
-      ""
-    ],
-    [
-      "نك",
-      "ikhafa"
-    ],
-    [
-      "ُمْ س",
-      ""
-    ],
-    [
-      "ُو",
-      "madda_obligatory"
-    ],
-    [
-      "ٓء",
-      ""
-    ],
-    [
-      "ًۢا",
-      "iqlab"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ب",
-      "iqlab"
-    ],
-    [
-      "ِجَهَ",
-      ""
-    ],
-    [
-      "ـٰ",
-      "madda_normal"
-    ],
-    [
-      "لَ",
-      ""
-    ],
-    [
-      "ةٍ",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ث",
-      "ikhafa"
-    ],
-    [
-      "ُ",
-      ""
-    ],
-    [
-      "مّ",
-      "ghunnah"
-    ],
-    [
-      "َ تَابَ م",
-      ""
-    ],
-    [
-      "ِنۢ",
-      "iqlab"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ب",
-      "iqlab"
-    ],
-    [
-      "َعْدِه",
-      ""
-    ],
-    [
-      "ِۦ",
-      "madda_normal"
-    ],
-    [
-      " وَأَصْلَحَ فَأَ",
-      ""
-    ],
-    [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َهُ",
-      ""
-    ],
-    [
-      "ۥ",
-      "madda_normal"
-    ],
-    [
-      " غَفُو",
-      ""
-    ],
-    [
-      "رٌ",
-      "idgham_wo_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ر",
-      "idgham_wo_ghunnah"
-    ],
-    [
-      "َّح",
-      ""
-    ],
-    [
-      "ِي",
-      "madda_permissible"
-    ],
-    [
-      "مٌ",
-      ""
-    ],
-    [
-      "۝٥٤",
+      "۝٢٥",
       "end"
     ]
   ],
-  "transliteration": "Wa-itha jaaka allatheenayu/minoona bi-ayatina faqul salamunAAalaykum kataba rabbukum AAala nafsihi arrahmataannahu man AAamila minkum soo-an bijahalatin thumma tabamin baAAdihi waaslaha faannahu ghafoorun raheem",
-  "translation": "And when those come to you who believe in Our verses, say, \"Peace be upon you. Your Lord has decreed upon Himself mercy: that any of you who does wrong out of ignorance and then repents after that and corrects himself - indeed, He is Forgiving and Merciful.\"",
+  "transliteration": "Qala rabbi ishrah lee sadree",
+  "translation": "[Moses] said, \"My Lord, expand [i.e., relax] for me my breast [with assurance]",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-18"
+  "date": "2026-12-19"
 }
