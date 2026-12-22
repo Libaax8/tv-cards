@@ -1,123 +1,11 @@
 {
-  "key": "2:263",
-  "reference": "Al-Baqarah 2:263",
-  "surah_arabic": "البقرة",
-  "arabic": "قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌ",
+  "key": "14:41",
+  "reference": "Ibrahim 14:41",
+  "surah_arabic": "ابراهيم",
+  "arabic": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
   "tajweed": [
     [
-      "قَوْ",
-      ""
-    ],
-    [
-      "لٌ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "م",
-      "idgham_ghunnah"
-    ],
-    [
-      "َّعْرُو",
-      ""
-    ],
-    [
-      "فٌ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "و",
-      "idgham_ghunnah"
-    ],
-    [
-      "َمَغْفِرَةٌ خَيْ",
-      ""
-    ],
-    [
-      "رٌ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "م",
-      "idgham_ghunnah"
-    ],
-    [
-      "ِّ",
-      ""
-    ],
-    [
-      "ن",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ص",
-      "ikhafa"
-    ],
-    [
-      "َدَقَ",
-      ""
-    ],
-    [
-      "ةٍ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ي",
-      "idgham_ghunnah"
-    ],
-    [
-      "َتْبَعُه",
-      ""
-    ],
-    [
-      "َآ",
-      "madda_obligatory"
-    ],
-    [
-      " أَ",
-      ""
-    ],
-    [
-      "ذًى",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ۗ",
-      "idgham_ghunnah"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "و",
-      "idgham_ghunnah"
-    ],
-    [
-      "َ",
+      "رَبَّنَا ",
       ""
     ],
     [
@@ -125,26 +13,46 @@
       "ham_wasl"
     ],
     [
-      "للَّهُ غَنِىٌّ حَل",
+      "غْفِرْ لِى وَلِو",
       ""
     ],
     [
-      "ِي",
+      "َٰ",
+      "madda_normal"
+    ],
+    [
+      "لِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْحِس",
+      ""
+    ],
+    [
+      "َا",
       "madda_permissible"
     ],
     [
-      "مٌ",
+      "ب",
+      "qalaqah"
+    ],
+    [
+      "ُ",
       ""
     ],
     [
-      "۝٢٦٣",
+      "۝٤١",
       "end"
     ]
   ],
-  "transliteration": "Qawlun maAAroofun wamaghfiratun khayrun minsadaqatin yatbaAAuha athan wallahughaniyyun haleem",
-  "translation": "Kind speech and forgiveness are better than charity followed by injury. And Allāh is Free of need and Forbearing.",
+  "transliteration": "Rabbana ighfir lee waliwalidayyawalilmu/mineena yawma yaqoomu alhisab",
+  "translation": "Our Lord, forgive me and my parents and the believers the Day the account is established.\"",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-21"
+  "date": "2026-12-22"
 }
