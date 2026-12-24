@@ -1,19 +1,19 @@
 {
-  "key": "33:56",
-  "reference": "Al-Ahzab 33:56",
-  "surah_arabic": "الأحزاب",
-  "arabic": "إِنَّ ٱللَّهَ وَمَلَـٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِىِّ ۚ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ صَلُّوا۟ عَلَيْهِ وَسَلِّمُوا۟ تَسْلِيمًا",
+  "key": "96:1",
+  "reference": "Al-'Alaq 96:1",
+  "surah_arabic": "العلق",
+  "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
   "tajweed": [
     [
-      "إِ",
+      "ٱ",
       ""
     ],
     [
-      "نّ",
-      "ghunnah"
+      "قْ",
+      "qalaqah"
     ],
     [
-      "َ ",
+      "رَأْ بِ",
       ""
     ],
     [
@@ -21,23 +21,7 @@
       "ham_wasl"
     ],
     [
-      "للَّهَ وَمَلَ",
-      ""
-    ],
-    [
-      "ـٰٓ",
-      "madda_obligatory"
-    ],
-    [
-      "ئِكَتَهُ",
-      ""
-    ],
-    [
-      "ۥ",
-      "madda_normal"
-    ],
-    [
-      " يُصَلُّونَ عَلَى ",
+      "سْمِ رَبِّكَ ",
       ""
     ],
     [
@@ -45,66 +29,26 @@
       "ham_wasl"
     ],
     [
-      "ل",
-      "laam_shamsiyah"
-    ],
-    [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َبِىِّ ۚ يَ",
+      "لَّذِى خَلَ",
       ""
     ],
     [
-      "ـٰٓ",
-      "madda_obligatory"
+      "ق",
+      "qalaqah"
     ],
     [
-      "أَيُّهَا ",
+      "َ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "لَّذِينَ ءَامَنُو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " صَلُّو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " عَلَيْهِ وَسَلِّمُو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " تَسْلِيمًا",
-      ""
-    ],
-    [
-      "۝٥٦",
+      "۝١",
       "end"
     ]
   ],
-  "transliteration": "Inna Allaha wamala-ikatahu yusalloonaAAala annabiyyi ya ayyuha allatheenaamanoo salloo AAalayhi wasallimoo tasleema",
-  "translation": "Indeed, Allāh confers blessing upon the Prophet, and His angels [ask Him to do so]. O you who have believed, ask [Allāh to confer] blessing upon him and ask [Allāh to grant him] peace.",
+  "transliteration": "Iqra/ bi-ismi rabbika allathee khalaq",
+  "translation": "Recite in the name of your Lord who created",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-23"
+  "date": "2026-12-24"
 }
