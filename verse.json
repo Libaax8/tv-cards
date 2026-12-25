@@ -1,19 +1,11 @@
 {
-  "key": "96:1",
-  "reference": "Al-'Alaq 96:1",
-  "surah_arabic": "العلق",
-  "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+  "key": "7:205",
+  "reference": "Al-A'raf 7:205",
+  "surah_arabic": "الأعراف",
+  "arabic": "وَٱذْكُر رَّبَّكَ فِى نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ ٱلْجَهْرِ مِنَ ٱلْقَوْلِ بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ وَلَا تَكُن مِّنَ ٱلْغَـٰفِلِينَ",
   "tajweed": [
     [
-      "ٱ",
-      ""
-    ],
-    [
-      "قْ",
-      "qalaqah"
-    ],
-    [
-      "رَأْ بِ",
+      "وَ",
       ""
     ],
     [
@@ -21,7 +13,39 @@
       "ham_wasl"
     ],
     [
-      "سْمِ رَبِّكَ ",
+      "ذْكُر رَّبَّكَ فِى نَفْسِكَ تَضَرُّ",
+      ""
+    ],
+    [
+      "عًا",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "و",
+      "idgham_ghunnah"
+    ],
+    [
+      "َخِيفَ",
+      ""
+    ],
+    [
+      "ةً",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "و",
+      "idgham_ghunnah"
+    ],
+    [
+      "َدُونَ ",
       ""
     ],
     [
@@ -29,26 +53,82 @@
       "ham_wasl"
     ],
     [
-      "لَّذِى خَلَ",
+      "لْجَهْرِ مِنَ ",
       ""
     ],
     [
-      "ق",
-      "qalaqah"
+      "ٱ",
+      "ham_wasl"
     ],
     [
-      "َ",
+      "لْقَوْلِ بِ",
       ""
     ],
     [
-      "۝١",
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْغُدُوِّ وَ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْـَٔاصَالِ وَلَا تَك",
+      ""
+    ],
+    [
+      "ُن",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "م",
+      "idgham_ghunnah"
+    ],
+    [
+      "ِّنَ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْغَ",
+      ""
+    ],
+    [
+      "ـٰ",
+      "madda_normal"
+    ],
+    [
+      "فِل",
+      ""
+    ],
+    [
+      "ِي",
+      "madda_permissible"
+    ],
+    [
+      "نَ",
+      ""
+    ],
+    [
+      "۝٢٠٥",
       "end"
     ]
   ],
-  "transliteration": "Iqra/ bi-ismi rabbika allathee khalaq",
-  "translation": "Recite in the name of your Lord who created",
+  "transliteration": "Wathkur rabbaka fee nafsikatadarruAAan wakheefatan wadoona aljahri mina alqawli bilghuduwwiwal-asali wala takun mina alghafileen",
+  "translation": "And remember your Lord within yourself in humility and in fear without being apparent in speech - in the mornings and the evenings. And do not be among the heedless.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-24"
+  "date": "2026-12-25"
 }
