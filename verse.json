@@ -1,35 +1,35 @@
 {
-  "key": "64:11",
-  "reference": "At-Taghabun 64:11",
-  "surah_arabic": "التغابن",
-  "arabic": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ ۚ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌ",
+  "key": "3:92",
+  "reference": "Ali 'Imran 3:92",
+  "surah_arabic": "آل عمران",
+  "arabic": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا۟ مِن شَىْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
   "tajweed": [
     [
-      "م",
+      "لَ",
       ""
     ],
     [
-      "َآ",
-      "madda_obligatory"
-    ],
-    [
-      " أَصَابَ م",
-      ""
-    ],
-    [
-      "ِن",
-      "idgham_ghunnah"
+      "ن",
+      "ikhafa"
     ],
     [
       " ",
       ""
     ],
     [
-      "م",
-      "idgham_ghunnah"
+      "ت",
+      "ikhafa"
     ],
     [
-      "ُّصِيبَةٍ إِلَّا بِإِذْنِ ",
+      "َنَالُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " ",
       ""
     ],
     [
@@ -37,39 +37,79 @@
       "ham_wasl"
     ],
     [
-      "للَّهِ ۗ وَم",
+      "لْبِرَّ حَتَّىٰ تُ",
       ""
     ],
     [
-      "َن",
-      "idgham_ghunnah"
+      "نف",
+      "ikhafa"
+    ],
+    [
+      "ِقُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " مِ",
+      ""
+    ],
+    [
+      "مّ",
+      "ghunnah"
+    ],
+    [
+      "َا تُحِبُّونَ ۚ وَمَا تُ",
+      ""
+    ],
+    [
+      "نف",
+      "ikhafa"
+    ],
+    [
+      "ِقُو",
+      ""
+    ],
+    [
+      "ا۟",
+      "slnt"
+    ],
+    [
+      " مِ",
+      ""
+    ],
+    [
+      "ن",
+      "ikhafa"
     ],
     [
       " ",
       ""
     ],
     [
-      "ي",
-      "idgham_ghunnah"
-    ],
-    [
-      "ُؤْم",
-      ""
-    ],
-    [
-      "ِنۢ",
-      "iqlab"
+      "شَىْءٍ",
+      "ikhafa"
     ],
     [
       " ",
       ""
     ],
     [
-      "ب",
-      "iqlab"
+      "ف",
+      "ikhafa"
     ],
     [
-      "ِ",
+      "َإِ",
+      ""
+    ],
+    [
+      "نّ",
+      "ghunnah"
+    ],
+    [
+      "َ ",
       ""
     ],
     [
@@ -77,23 +117,15 @@
       "ham_wasl"
     ],
     [
-      "للَّهِ يَهْدِ قَلْبَهُ",
+      "للَّهَ بِه",
       ""
     ],
     [
-      "ۥ",
+      "ِۦ",
       "madda_normal"
     ],
     [
-      " ۚ وَ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "للَّهُ بِكُلِّ شَىْءٍ عَل",
+      " عَل",
       ""
     ],
     [
@@ -105,14 +137,14 @@
       ""
     ],
     [
-      "۝١١",
+      "۝٩٢",
       "end"
     ]
   ],
-  "transliteration": "Ma asaba min museebatinilla bi-ithni Allahi waman yu/min billahiyahdi qalbahu wallahu bikulli shay-in AAaleem",
-  "translation": "No disaster strikes except by permission of Allāh. And whoever believes in Allāh - He will guide his heart. And Allāh is Knowing of all things.",
+  "transliteration": "Lan tanaloo albirra hattatunfiqoo mimma tuhibboona wama tunfiqoo minshay-in fa-inna Allaha bihi AAaleem",
+  "translation": "Never will you attain the good [reward] until you spend [in the way of Allāh] from that which you love. And whatever you spend - indeed, Allāh is Knowing of it.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-27"
+  "date": "2026-12-28"
 }
