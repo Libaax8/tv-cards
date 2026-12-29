@@ -1,35 +1,11 @@
 {
-  "key": "3:92",
-  "reference": "Ali 'Imran 3:92",
-  "surah_arabic": "آل عمران",
-  "arabic": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ ۚ وَمَا تُنفِقُوا۟ مِن شَىْءٍ فَإِنَّ ٱللَّهَ بِهِۦ عَلِيمٌ",
+  "key": "16:127",
+  "reference": "An-Nahl 16:127",
+  "surah_arabic": "النحل",
+  "arabic": "وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ",
   "tajweed": [
     [
-      "لَ",
-      ""
-    ],
-    [
-      "ن",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ت",
-      "ikhafa"
-    ],
-    [
-      "َنَالُو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " ",
+      "وَ",
       ""
     ],
     [
@@ -37,23 +13,39 @@
       "ham_wasl"
     ],
     [
-      "لْبِرَّ حَتَّىٰ تُ",
+      "صْبِرْ وَمَا صَ",
       ""
     ],
     [
-      "نف",
-      "ikhafa"
+      "بْ",
+      "qalaqah"
     ],
     [
-      "ِقُو",
+      "رُكَ إِلَّا بِ",
       ""
     ],
     [
-      "ا۟",
-      "slnt"
+      "ٱ",
+      "ham_wasl"
     ],
     [
-      " مِ",
+      "للَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْ",
+      ""
+    ],
+    [
+      "قٍ",
+      "idgham_ghunnah"
+    ],
+    [
+      " ",
+      ""
+    ],
+    [
+      "م",
+      "idgham_ghunnah"
+    ],
+    [
+      "ِّ",
       ""
     ],
     [
@@ -61,90 +53,26 @@
       "ghunnah"
     ],
     [
-      "َا تُحِبُّونَ ۚ وَمَا تُ",
+      "َا يَمْكُر",
       ""
     ],
     [
-      "نف",
-      "ikhafa"
-    ],
-    [
-      "ِقُو",
-      ""
-    ],
-    [
-      "ا۟",
-      "slnt"
-    ],
-    [
-      " مِ",
-      ""
-    ],
-    [
-      "ن",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "شَىْءٍ",
-      "ikhafa"
-    ],
-    [
-      " ",
-      ""
-    ],
-    [
-      "ف",
-      "ikhafa"
-    ],
-    [
-      "َإِ",
-      ""
-    ],
-    [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َ ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "للَّهَ بِه",
-      ""
-    ],
-    [
-      "ِۦ",
-      "madda_normal"
-    ],
-    [
-      " عَل",
-      ""
-    ],
-    [
-      "ِي",
+      "ُو",
       "madda_permissible"
     ],
     [
-      "مٌ",
+      "نَ",
       ""
     ],
     [
-      "۝٩٢",
+      "۝١٢٧",
       "end"
     ]
   ],
-  "transliteration": "Lan tanaloo albirra hattatunfiqoo mimma tuhibboona wama tunfiqoo minshay-in fa-inna Allaha bihi AAaleem",
-  "translation": "Never will you attain the good [reward] until you spend [in the way of Allāh] from that which you love. And whatever you spend - indeed, Allāh is Knowing of it.",
+  "transliteration": "Wasbir wama sabrukailla billahi wala tahzanAAalayhim wala taku fee dayqin mimmayamkuroon",
+  "translation": "And be patient, [O Muḥammad], and your patience is not but through Allāh. And do not grieve over them and do not be in distress over what they conspire.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-28"
+  "date": "2026-12-29"
 }
