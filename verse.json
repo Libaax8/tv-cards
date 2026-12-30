@@ -1,78 +1,126 @@
 {
-  "key": "16:127",
-  "reference": "An-Nahl 16:127",
-  "surah_arabic": "النحل",
-  "arabic": "وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ",
+  "key": "41:34",
+  "reference": "Fussilat 41:34",
+  "surah_arabic": "فصلت",
+  "arabic": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ",
   "tajweed": [
+    [
+      "وَلَا تَسْتَوِى ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْحَسَنَةُ وَلَا ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "ل",
+      "laam_shamsiyah"
+    ],
+    [
+      "سَّيِّئَةُ ۚ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "دْ",
+      "qalaqah"
+    ],
+    [
+      "فَعْ بِ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لَّتِى هِىَ أَحْسَنُ فَإِذَا ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لَّذِى بَيْنَكَ وَبَيْنَهُ",
+      ""
+    ],
+    [
+      "ۥ",
+      "madda_normal"
+    ],
+    [
+      " عَد",
+      ""
+    ],
+    [
+      "َٰ",
+      "madda_normal"
+    ],
     [
       "وَ",
       ""
     ],
     [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "صْبِرْ وَمَا صَ",
-      ""
-    ],
-    [
-      "بْ",
-      "qalaqah"
-    ],
-    [
-      "رُكَ إِلَّا بِ",
-      ""
-    ],
-    [
-      "ٱ",
-      "ham_wasl"
-    ],
-    [
-      "للَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْ",
-      ""
-    ],
-    [
-      "قٍ",
-      "idgham_ghunnah"
+      "ةٌ",
+      "ikhafa"
     ],
     [
       " ",
       ""
     ],
     [
-      "م",
-      "idgham_ghunnah"
+      "ك",
+      "ikhafa"
     ],
     [
-      "ِّ",
+      "َأَ",
       ""
     ],
     [
-      "مّ",
+      "نّ",
       "ghunnah"
     ],
     [
-      "َا يَمْكُر",
+      "َهُ",
       ""
     ],
     [
-      "ُو",
+      "ۥ",
+      "madda_normal"
+    ],
+    [
+      " وَلِىٌّ حَم",
+      ""
+    ],
+    [
+      "ِي",
       "madda_permissible"
     ],
     [
-      "نَ",
+      "مٌ",
       ""
     ],
     [
-      "۝١٢٧",
+      "۝٣٤",
       "end"
     ]
   ],
-  "transliteration": "Wasbir wama sabrukailla billahi wala tahzanAAalayhim wala taku fee dayqin mimmayamkuroon",
-  "translation": "And be patient, [O Muḥammad], and your patience is not but through Allāh. And do not grieve over them and do not be in distress over what they conspire.",
+  "transliteration": "Wala tastawee alhasanatu walaassayyi-atu idfaAA billatee hiya ahsanufa-itha allathee baynaka wabaynahu AAadawatunkaannahu waliyyun hameem",
+  "translation": "And not equal are the good deed and the bad. Repel [evil] by that [deed] which is better; and thereupon, the one whom between you and him is enmity [will become] as though he was a devoted friend.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2026-12-29"
+  "date": "2026-12-30"
 }
