@@ -1,11 +1,11 @@
 {
-  "key": "10:62",
-  "reference": "Yunus 10:62",
-  "surah_arabic": "يونس",
-  "arabic": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+  "key": "29:45",
+  "reference": "Al-'Ankabut 29:45",
+  "surah_arabic": "العنكبوت",
+  "arabic": "ٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِنَ ٱلْكِتَـٰبِ وَأَقِمِ ٱلصَّلَوٰةَ ۖ إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۗ وَلَذِكْرُ ٱللَّهِ أَكْبَرُ ۗ وَٱللَّهُ يَعْلَمُ مَا تَصْنَعُونَ",
   "tajweed": [
     [
-      "أَل",
+      "ٱتْلُ م",
       ""
     ],
     [
@@ -13,23 +13,7 @@
       "madda_obligatory"
     ],
     [
-      " إِ",
-      ""
-    ],
-    [
-      "نّ",
-      "ghunnah"
-    ],
-    [
-      "َ أَوْلِي",
-      ""
-    ],
-    [
-      "َا",
-      "madda_obligatory"
-    ],
-    [
-      "ٓءَ ",
+      " أُوحِىَ إِلَيْكَ مِنَ ",
       ""
     ],
     [
@@ -37,7 +21,119 @@
       "ham_wasl"
     ],
     [
-      "للَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَن",
+      "لْكِتَ",
+      ""
+    ],
+    [
+      "ـٰ",
+      "madda_normal"
+    ],
+    [
+      "بِ وَأَقِمِ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "ل",
+      "laam_shamsiyah"
+    ],
+    [
+      "صَّلَ",
+      ""
+    ],
+    [
+      "و",
+      "slnt"
+    ],
+    [
+      "ٰ",
+      "madda_normal"
+    ],
+    [
+      "ةَ ۖ إِ",
+      ""
+    ],
+    [
+      "نّ",
+      "ghunnah"
+    ],
+    [
+      "َ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "ل",
+      "laam_shamsiyah"
+    ],
+    [
+      "صَّلَ",
+      ""
+    ],
+    [
+      "و",
+      "slnt"
+    ],
+    [
+      "ٰ",
+      "madda_normal"
+    ],
+    [
+      "ةَ تَنْهَىٰ عَنِ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْفَحْش",
+      ""
+    ],
+    [
+      "َا",
+      "madda_obligatory"
+    ],
+    [
+      "ٓءِ وَ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "لْمُ",
+      ""
+    ],
+    [
+      "نك",
+      "ikhafa"
+    ],
+    [
+      "َرِ ۗ وَلَذِكْرُ ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "للَّهِ أَكْبَرُ ۗ وَ",
+      ""
+    ],
+    [
+      "ٱ",
+      "ham_wasl"
+    ],
+    [
+      "للَّهُ يَعْلَمُ مَا تَصْنَع",
       ""
     ],
     [
@@ -49,14 +145,14 @@
       ""
     ],
     [
-      "۝٦٢",
+      "۝٤٥",
       "end"
     ]
   ],
-  "transliteration": "Ala inna awliyaa Allahila khawfun AAalayhim wala hum yahzanoon",
-  "translation": "Unquestionably, [for] the allies of Allāh there will be no fear concerning them, nor will they grieve -",
+  "transliteration": "Otlu ma oohiya ilayka minaalkitabi waaqimi assalata inna assalatatanha AAani alfahsha-i walmunkariwalathikru Allahi akbaru wallahuyaAAlamu ma tasnaAAoon",
+  "translation": "Recite, [O Muḥammad], what has been revealed to you of the Book and establish prayer. Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allāh is greater. And Allāh knows that which you do.",
   "translation_by": "Saheeh International",
   "source": "quran.com",
   "checked_against": "alquran.cloud (Tanzil)",
-  "date": "2027-01-01"
+  "date": "2027-01-02"
 }
